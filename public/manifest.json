@@ -1,0 +1,9 @@
+{
+  "short_name": "Simple Payroll",
+  "name": "Simple Payroll",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
