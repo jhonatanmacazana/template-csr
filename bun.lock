@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "caja-polladas",
+      "name": "template-csr",
       "dependencies": {
         "@hookform/resolvers": "^5.2.2",
         "@t3-oss/env-core": "^0.13.11",
